@@ -1,0 +1,22 @@
+{
+  "name": "scam-sentry",
+  "version": "1.0.0",
+  "description": "ScamSentry - AI powered scam detection agents",
+  "main": "index.ts",
+  "scripts": {
+    "test": "ts-node src/test_tools.ts",
+    "start:agent": "ts-node src/agent.ts",
+    "start:dashboard": "python src/dashboard.py"
+  },
+  "dependencies": {
+    "@sanity/client": "^6.0.0",
+    "chalk": "^4.1.2",
+    "dotenv": "^16.0.0",
+    "puppeteer-core": "^24.31.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "ts-node": "^10.0.0",
+    "typescript": "^5.0.0"
+  }
+}

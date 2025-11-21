@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: scam-sentry
+    env: node
+    plan: free
+    buildCommand: "npm install"
+    startCommand: "npx ts-node src/agent.ts"
+    envVars:
+      - key: NODE_VERSION
+        value: 18
